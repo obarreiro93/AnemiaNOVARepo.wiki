@@ -1,7 +1,14 @@
-Orlando - Add DB connection for Settings/Change Ranges View Controller  
+**Orlando**   
+- Add DB connection for Settings/Change Ranges View Controller  
 
-Josh - convert project to Xcode 6 standards  
+**Josh **  
+- Convert project to Xcode 6 standards 
+- New main input screen for diagnostic mode 
 
-Brandon - Update Sqlite database to prototype values and add additional entity for Age Dep Tests  
+**Brandon**  
+- Update Sqlite database to prototype values (finish Tree table)
+- Add additional entity for Age Dep Tests  
 
-Damir - create UI wire diagram and finish converting images for diff devices
+**Damir**   
+- create UI wire diagram  
+- finish converting images for diff devices
