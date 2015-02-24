@@ -1,7 +1,7 @@
 **Orlando**   
 - Add DB connection for Settings/Change Ranges View Controller  
 
-**Josh **  
+**Josh**  
 - Convert project to Xcode 6 standards 
 - New main input screen for diagnostic mode 
 
